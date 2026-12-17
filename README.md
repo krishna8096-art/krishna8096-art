@@ -1,30 +1,27 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/krishna8096-art/krishna8096-art/main/banner.svg" alt="Sri Sai Krishna banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:2d0a4e,100:7b2ff7&height=260&section=header&text=Sri%20Sai%20Krishna&fontSize=62&fontColor=ffffff&stroke=7b2ff7&strokeWidth=2&animation=twinkling&fontAlignY=40&desc=%E3%80%8C%20Full%20Stack%20Developer%20%C2%B7%20AI%20Enthusiast%20%C2%B7%20Eternal%20Learner%20%E3%80%8D&descAlignY=62&descSize=18" width="100%" />
 
 <a href="https://github.com/krishna8096-art">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B388FF&background=0D022100&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Training+hard+like+a+shonen+hero;%F0%9F%92%BB+Python+%7C+React+%7C+Django+%7C+SQL;%F0%9F%8C%99+Turning+ideas+into+working+web+apps;%F0%9F%A4%9D+Open+to+internships+and+entry-level+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B388FF&background=00000000&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Level+up+every+day+%E2%80%94+like+a+true+shonen+hero;%F0%9F%92%BB+Python+%7C+React+%7C+Django+%7C+SQL;%F0%9F%8C%99+Turning+ideas+into+working+web+apps;%F0%9F%A4%9D+Open+to+internships+and+entry-level+roles" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-![Visitors](https://komarev.com/ghpvc/?username=krishna8096-art&label=Visitors&color=7b2ff7&style=for-the-badge&labelColor=0d0221)
+![Profile Views](https://komarev.com/ghpvc/?username=krishna8096-art&label=Visitors&color=7b2ff7&style=for-the-badge&labelColor=0d0221)
 ![Followers](https://img.shields.io/github/followers/krishna8096-art?style=for-the-badge&color=7b2ff7&labelColor=0d0221)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Work-00e676?style=for-the-badge&labelColor=0d0221)
 
 </div>
 
-<!-- OPTIONAL ANIME GIF: upload a GIF named anime.gif to your repo, then remove these comment marks
-<div align="center">
-  <img src="https://raw.githubusercontent.com/krishna8096-art/krishna8096-art/main/anime.gif" width="100%" />
-</div>
+<!-- OPTIONAL: add your favourite anime GIF here.
+Upload a GIF to your repo (Add file > Upload files), then use:
+<div align="center"><img src="YOUR-GIF-LINK" width="300" /></div>
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,100:2d0a4e&height=4&section=header" width="100%" />
+---
 
-## 🌌 Character Profile
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0221&height=1&section=header" width="0" height="0" />
+## 🌌 ✦ Character Profile ✦
 
 ```yaml
 Name        : Uyyala Sri Sai Krishna
@@ -68,7 +65,7 @@ Status      : Ready for the next mission ⚔️
 
 ---
 
-## 🗡️ Missions Completed
+## 🗡️ Missions Completed (Projects)
 
 <div align="center">
 
@@ -86,7 +83,7 @@ A web app that gives farmers daily market prices, government schemes, weather up
 
 ---
 
-## 🏯 Training Arc
+## 🏯 Training Arc (Internships)
 
 ```text
 ⚡ Full Stack Development (MERN)  |  SmartBridge & APSCHE
@@ -100,7 +97,7 @@ A web app that gives farmers daily market prices, government schemes, weather up
 
 ---
 
-## 🏅 Badges Earned
+## 🏅 Badges Earned (Certifications)
 
 - 🥇 Artificial Intelligence, *SmartBridge & APSCHE*
 - 🥇 Full Stack Development (MERN), *SmartBridge & APSCHE*
@@ -112,7 +109,7 @@ A web app that gives farmers daily market prices, government schemes, weather up
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=krishna8096-art&show_icons=true&theme=radical&bg_color=0d0221&border_color=7b2ff7&title_color=B388FF&icon_color=7b2ff7&text_color=ffffff" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=krishna8096-art&show_icons=true&theme=radical&bg_color=0d0221&border_color=7b2ff7&title_color=B388FF&icon_color=7b2ff7&text_color=ffffff&hide_border=false" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna8096-art&layout=compact&theme=radical&bg_color=0d0221&border_color=7b2ff7&title_color=B388FF&text_color=ffffff" />
 
 <img src="https://streak-stats.demolab.com?user=krishna8096-art&theme=radical&background=0d0221&ring=7b2ff7&fire=B388FF&currStreakLabel=B388FF&border=7b2ff7" />
@@ -138,6 +135,9 @@ A web app that gives farmers daily market prices, government schemes, weather up
 
 [![Email](https://img.shields.io/badge/Email-0d0221?style=for-the-badge&logo=gmail&logoColor=B388FF)](mailto:srisaikrishnauyyala@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=B388FF)](https://github.com/krishna8096-art)
+<!-- Add LinkedIn if you have it:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=B388FF)](https://linkedin.com/in/YOUR-USERNAME)
+-->
 
 <br/>
 
